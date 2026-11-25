@@ -1,0 +1,70 @@
+type: default
+time: 1s
+memory: 256m
+checker_type: default
+detail: case
+subtasks:
+- id: 1
+  type: sum
+  score: 100
+  cases:
+  - input: test1.in
+    output: test1.out
+    score: 5
+  - input: test2.in
+    output: test2.out
+    score: 5
+  - input: test3.in
+    output: test3.out
+    score: 5
+  - input: test4.in
+    output: test4.out
+    score: 5
+  - input: test5.in
+    output: test5.out
+    score: 5
+  - input: test6.in
+    output: test6.out
+    score: 5
+  - input: test7.in
+    output: test7.out
+    score: 5
+  - input: test8.in
+    output: test8.out
+    score: 5
+  - input: test9.in
+    output: test9.out
+    score: 5
+  - input: test10.in
+    output: test10.out
+    score: 5
+  - input: test11.in
+    output: test11.out
+    score: 5
+  - input: test12.in
+    output: test12.out
+    score: 5
+  - input: test13.in
+    output: test13.out
+    score: 5
+  - input: test14.in
+    output: test14.out
+    score: 5
+  - input: test15.in
+    output: test15.out
+    score: 5
+  - input: test16.in
+    output: test16.out
+    score: 5
+  - input: test17.in
+    output: test17.out
+    score: 5
+  - input: test18.in
+    output: test18.out
+    score: 5
+  - input: test19.in
+    output: test19.out
+    score: 5
+  - input: test20.in
+    output: test20.out
+    score: 5
